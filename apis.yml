@@ -1,0 +1,27 @@
+aid: verisbom-com
+name: VeriSBOM
+description: 'VeriSBOM is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/verisbom-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://verisbom.com/.well-known/apis.json
+x-submission-notes: 'OWNER SUBMISSION. APIs.json: https://verisbom.com/.well-known/apis.json'
+x-submission-probe: 2026-12-24 root 200, invented path 404; https://verisbom.com/.well-known/apis.json
+  200 application/json 2209; /openapi.json 200 openapi ops~4; /llms.txt 200 text/plain 13552; /apis.json
+  200 application/json 2209
