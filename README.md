@@ -64,23 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VeriSBOM is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+VeriSBOM is a software supply-chain inspection service operated by SlateRule (SlateRule Instruments) that analyzes public GitHub repositories, lockfiles and CycloneDX 1.5 / SPDX 2.3 SBOMs for OSV.dev and CISA KEV vulnerabilities, SPDX license clearance and EU Cyber Resilience Act technical readiness. It offers a keyless public HTTP API, hosted verification passes and badges, Annex VII dossier exports and an MCP server. It states it is not an EU Notified Body or legal counsel.
 
-**Areas:** Company
+**Areas:** Company · SBOM · Software Supply Chain Security · EU Cyber Resilience Act · Vulnerability Management · License Compliance · CycloneDX · SPDX · Compliance
 
 ## VeriSBOM on APIs.io
 
 Everything profiled for VeriSBOM is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/verisbom-com/](https://apis.io/providers/verisbom-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (4)
+
+- [VeriSBOM Analyze API](https://apis.io/apis/verisbom-com/verisbom-com-analyze-api/) — The Analyze API from VeriSBOM, for analyze.
+- [VeriSBOM Badge API](https://apis.io/apis/verisbom-com/verisbom-com-badge-api/) — The Badge API from VeriSBOM, for badge.
+- [VeriSBOM Check API](https://apis.io/apis/verisbom-com/verisbom-com-check-api/) — The Check API from VeriSBOM, for check.
+- [VeriSBOM Passes API](https://apis.io/apis/verisbom-com/verisbom-com-passes-api/) — The Passes API from VeriSBOM, for passes.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VeriSBOM Agentic Access](https://apis.io/agentic-access/verisbom-com/verisbom-com-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [VeriSBOM Openapi Overlay](https://apis.io/overlays/verisbom-com/verisbom-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VeriSBOM API Rules](https://apis.io/rules/verisbom-com/verisbom-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VeriSBOM Authentication](https://apis.io/security/verisbom-com/verisbom-com-authentication/)
+- [VeriSBOM Domain Security](https://apis.io/security/verisbom-com/verisbom-com-domain-security/)
+- [VeriSBOM Vulnerability Disclosure](https://apis.io/security/verisbom-com/verisbom-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VeriSBOM Plans Pricing](https://apis.io/plans/verisbom-com/verisbom-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [VeriSBOM Rate Limits](https://apis.io/rate-limits/verisbom-com/verisbom-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://verisbom.com/.well-known/apis.json)
+- [Website](https://verisbom.com/)
+- [Documentation](https://verisbom.com/guides)
+- [Getting started](https://verisbom.com/guides/github-actions-eu-cra-sbom)
+- [Pricing](https://verisbom.com/pricing)
+- [Security](https://verisbom.com/privacy)
+- [Terms of service](https://verisbom.com/terms)
+- [Privacy policy](https://verisbom.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/verisbom-com/](https://apis.io/providers/verisbom-com/).
+**Kin Score 53.3** — developing · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 88.3 |
+| Contract quality | 46.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 30.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/verisbom-com/](https://apis.io/providers/verisbom-com/).
 
 ## How this profile is made
 
